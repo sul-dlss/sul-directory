@@ -1,5 +1,3 @@
-@import "jquery.dataTables.min.css";
-
 #staffdir_info {
   float: left;
 }
@@ -134,12 +132,12 @@ table.display thead th {
 
 .paginate_button.next {
   padding-right: 16px;
-  background: image_url("rightarrow.png") no-repeat top right;
+  background: url("rightarrow.png") no-repeat top right;
 }
 
 .paginate_button.previous {
   padding-left: 16px;
-  background: image_url("leftarrow.png") no-repeat top left;
+  background: url("leftarrow.png") no-repeat top left;
 }
 
 .paginate_button {
